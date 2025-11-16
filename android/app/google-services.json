@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "228869692605",
+    "firebase_url": "https://cityonmob-fd81b.firebaseio.com",
+    "project_id": "cityonmob-fd81b",
+    "storage_bucket": "cityonmob-fd81b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228869692605:android:f1b931976d7fce925e6bd4",
+        "android_client_info": {
+          "package_name": "com.anakthi.cityonmob"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "228869692605-3ne77hnuoet7sp6b2tassab6lgmh50uj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYN7MR-xpyVLHWPn8qeRSD7w_895GBNWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "228869692605-3ne77hnuoet7sp6b2tassab6lgmh50uj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228869692605:android:e51d2f388ee8030a5e6bd4",
+        "android_client_info": {
+          "package_name": "com.anakthi.cityonmobbusiness"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "228869692605-3ne77hnuoet7sp6b2tassab6lgmh50uj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYN7MR-xpyVLHWPn8qeRSD7w_895GBNWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "228869692605-3ne77hnuoet7sp6b2tassab6lgmh50uj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228869692605:android:5f820a31216dc3335e6bd4",
+        "android_client_info": {
+          "package_name": "com.cityonmobbusiness"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "228869692605-e204j7e9r05v7pj4eegvrec28k0dstr4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cityonmobbusiness",
+            "certificate_hash": "e9fab3135c8fd53fc3d9ccbd5757b837c97b6a2c"
+          }
+        },
+        {
+          "client_id": "228869692605-3ne77hnuoet7sp6b2tassab6lgmh50uj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYN7MR-xpyVLHWPn8qeRSD7w_895GBNWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "228869692605-3ne77hnuoet7sp6b2tassab6lgmh50uj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
